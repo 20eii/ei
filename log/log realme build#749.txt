@@ -1,0 +1,62 @@
+eShare diagnostic report
+App: com.eshare.app
+Device: realme RMX3933
+Android: 16 (SDK 36)
+Generated: 2026-12-26 18:21:16
+
+=== EVENT LOG ===
+[2026-12-26 18:17:24.021] [app] Diagnostic journal initialized
+[2026-12-26 18:18:13.644] [host] Application-owned Sharing Area server started
+[2026-12-26 18:18:32.175] [session] Persistent socket session started
+[2026-12-26 18:18:44.592] [receive] Batch header received id=55968b39-9743-4175-838b-c492edad2bae files=1
+[2026-12-26 18:18:44.596] [receive] Incoming file started size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:19:05.321] [receive] File persisted successfully size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:19:05.329] [ack] ACK sent id=55968b39-9743-4175-838b-c492edad2bae files=1 bytes=138544462 success=true
+[2026-12-26 18:19:05.331] [receive] Batch persisted count=1 bytes=138544462
+[2026-12-26 18:19:10.200] [send] Batch started id=691ab2b8-8567-4aaa-9112-cf9b6cc25b0d files=1 bytes=138544462
+[2026-12-26 18:19:28.897] [send] Payload flushed id=691ab2b8-8567-4aaa-9112-cf9b6cc25b0d files=1; waiting for ACK
+[2026-12-26 18:19:29.147] [ack] ACK received id=691ab2b8-8567-4aaa-9112-cf9b6cc25b0d result=OK matched=true
+[2026-12-26 18:19:29.159] [send] Sender received success ACK for 1 file(s), bytes=138544462
+[2026-12-26 18:19:33.208] [socket-close] Closing session socket
+java.io.IOException: Anda keluar dari Sharing Area.
+  at com.eshare.app.SharingSession.disconnect(SharingSession.kt:470)
+  at com.eshare.app.EShareHostRuntime.stop(EShareHostRuntime.kt:251)
+  at com.eshare.app.MainActivity.stopReceive(MainActivity.kt:9820)
+  at com.eshare.app.MainActivity.showSharingAreaPage$lambda$0$13$0(MainActivity.kt:3249)
+  at com.eshare.app.MainActivity.$r8$lambda$bEgKqn9dxuIkojjRndkT-issQhE(MainActivity.kt:0)
+  at com.eshare.app.MainActivity$$ExternalSyntheticLambda242.onClick(R8$$SyntheticClass:0)
+  at com.android.internal.app.AlertController$ButtonHandler.handleMessage(AlertController.java:186)
+  at android.os.Handler.dispatchMessage(Handler.java:110)
+  at android.os.Looper.loopOnce(Looper.java:248)
+  at android.os.Looper.loop(Looper.java:338)
+  at android.app.ActivityThread.main(ActivityThread.java:9318)
+  at java.lang.reflect.Method.invoke(Native Method)
+  at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:652)
+  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:967)
+[2026-12-26 18:19:33.212] [disconnect] Sharing session disconnected
+java.io.IOException: Anda keluar dari Sharing Area.
+  at com.eshare.app.SharingSession.disconnect(SharingSession.kt:470)
+  at com.eshare.app.EShareHostRuntime.stop(EShareHostRuntime.kt:251)
+  at com.eshare.app.MainActivity.stopReceive(MainActivity.kt:9820)
+  at com.eshare.app.MainActivity.showSharingAreaPage$lambda$0$13$0(MainActivity.kt:3249)
+  at com.eshare.app.MainActivity.$r8$lambda$bEgKqn9dxuIkojjRndkT-issQhE(MainActivity.kt:0)
+  at com.eshare.app.MainActivity$$ExternalSyntheticLambda242.onClick(R8$$SyntheticClass:0)
+  at com.android.internal.app.AlertController$ButtonHandler.handleMessage(AlertController.java:186)
+  at android.os.Handler.dispatchMessage(Handler.java:110)
+  at android.os.Looper.loopOnce(Looper.java:248)
+  at android.os.Looper.loop(Looper.java:338)
+  at android.app.ActivityThread.main(ActivityThread.java:9318)
+  at java.lang.reflect.Method.invoke(Native Method)
+  at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:652)
+  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:967)
+[2026-12-26 18:19:33.215] [host] Application-owned Sharing Area stopped
+[2026-12-26 18:19:56.305] [session] Persistent socket session started
+[2026-12-26 18:20:12.675] [receive] Batch header received id=77e62193-0f76-4c22-bcfd-55de6370a724 files=1
+[2026-12-26 18:20:12.676] [receive] Incoming file started size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:20:32.248] [receive] File persisted successfully size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:20:32.254] [ack] ACK sent id=77e62193-0f76-4c22-bcfd-55de6370a724 files=1 bytes=138544462 success=true
+[2026-12-26 18:20:32.255] [receive] Batch persisted count=1 bytes=138544462
+[2026-12-26 18:20:38.262] [send] Batch started id=2c111dad-ed69-4876-86bc-d9b7a87a86b7 files=1 bytes=138544462
+[2026-12-26 18:20:58.609] [send] Payload flushed id=2c111dad-ed69-4876-86bc-d9b7a87a86b7 files=1; waiting for ACK
+[2026-12-26 18:20:59.004] [ack] ACK received id=2c111dad-ed69-4876-86bc-d9b7a87a86b7 result=OK matched=true
+[2026-12-26 18:20:59.014] [send] Sender received success ACK for 1 file(s), bytes=138544462

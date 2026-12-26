@@ -1,0 +1,83 @@
+eShare diagnostic report
+App: com.eshare.app
+Device: samsung SM-A515F
+Android: 15 (SDK 35)
+Generated: 2026-12-26 18:21:56
+
+=== EVENT LOG ===
+[2026-12-26 18:17:52.228] [app] Diagnostic journal initialized
+[2026-12-26 18:18:33.023] [session] Persistent socket session started
+[2026-12-26 18:18:45.422] [send] Batch started id=55968b39-9743-4175-838b-c492edad2bae files=1 bytes=138544462
+[2026-12-26 18:19:05.926] [send] Payload flushed id=55968b39-9743-4175-838b-c492edad2bae files=1; waiting for ACK
+[2026-12-26 18:19:06.181] [ack] ACK received id=55968b39-9743-4175-838b-c492edad2bae result=OK matched=true
+[2026-12-26 18:19:06.200] [send] Sender received success ACK for 1 file(s), bytes=138544462
+[2026-12-26 18:19:11.169] [receive] Batch header received id=691ab2b8-8567-4aaa-9112-cf9b6cc25b0d files=1
+[2026-12-26 18:19:11.185] [receive] Incoming file started size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:19:29.978] [receive] File persisted successfully size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:19:29.994] [ack] ACK sent id=691ab2b8-8567-4aaa-9112-cf9b6cc25b0d files=1 bytes=138544462 success=true
+[2026-12-26 18:19:29.997] [receive] Batch persisted count=1 bytes=138544462
+[2026-12-26 18:19:34.559] [reader-failed] Session reader failed; socket will close
+java.net.SocketException: Software caused connection abort
+  at java.net.SocketInputStream.socketRead0(Native Method)
+  at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+  at java.net.SocketInputStream.read(SocketInputStream.java:173)
+  at java.net.SocketInputStream.read(SocketInputStream.java:143)
+  at java.io.BufferedInputStream.fill(BufferedInputStream.java:239)
+  at java.io.BufferedInputStream.read1(BufferedInputStream.java:279)
+  at java.io.BufferedInputStream.read(BufferedInputStream.java:338)
+  at java.io.DataInputStream.readFully(DataInputStream.java:203)
+  at java.io.DataInputStream.readUnsignedShort(DataInputStream.java:346)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:591)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:566)
+  at com.eshare.app.SharingSession.readLoop(SharingSession.kt:298)
+  at com.eshare.app.SharingSession.start$lambda$2(SharingSession.kt:131)
+  at com.eshare.app.SharingSession.$r8$lambda$4TQKV3Lya_BBrGej71yOU0XCz6k(SharingSession.kt:0)
+  at com.eshare.app.SharingSession$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+  at java.lang.Thread.run(Thread.java:1012)
+[2026-12-26 18:19:34.561] [socket-close] Closing session socket
+java.net.SocketException: Software caused connection abort
+  at java.net.SocketInputStream.socketRead0(Native Method)
+  at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+  at java.net.SocketInputStream.read(SocketInputStream.java:173)
+  at java.net.SocketInputStream.read(SocketInputStream.java:143)
+  at java.io.BufferedInputStream.fill(BufferedInputStream.java:239)
+  at java.io.BufferedInputStream.read1(BufferedInputStream.java:279)
+  at java.io.BufferedInputStream.read(BufferedInputStream.java:338)
+  at java.io.DataInputStream.readFully(DataInputStream.java:203)
+  at java.io.DataInputStream.readUnsignedShort(DataInputStream.java:346)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:591)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:566)
+  at com.eshare.app.SharingSession.readLoop(SharingSession.kt:298)
+  at com.eshare.app.SharingSession.start$lambda$2(SharingSession.kt:131)
+  at com.eshare.app.SharingSession.$r8$lambda$4TQKV3Lya_BBrGej71yOU0XCz6k(SharingSession.kt:0)
+  at com.eshare.app.SharingSession$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+  at java.lang.Thread.run(Thread.java:1012)
+[2026-12-26 18:19:34.577] [disconnect] Sharing session disconnected
+java.net.SocketException: Software caused connection abort
+  at java.net.SocketInputStream.socketRead0(Native Method)
+  at java.net.SocketInputStream.socketRead(SocketInputStream.java:118)
+  at java.net.SocketInputStream.read(SocketInputStream.java:173)
+  at java.net.SocketInputStream.read(SocketInputStream.java:143)
+  at java.io.BufferedInputStream.fill(BufferedInputStream.java:239)
+  at java.io.BufferedInputStream.read1(BufferedInputStream.java:279)
+  at java.io.BufferedInputStream.read(BufferedInputStream.java:338)
+  at java.io.DataInputStream.readFully(DataInputStream.java:203)
+  at java.io.DataInputStream.readUnsignedShort(DataInputStream.java:346)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:591)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:566)
+  at com.eshare.app.SharingSession.readLoop(SharingSession.kt:298)
+  at com.eshare.app.SharingSession.start$lambda$2(SharingSession.kt:131)
+  at com.eshare.app.SharingSession.$r8$lambda$4TQKV3Lya_BBrGej71yOU0XCz6k(SharingSession.kt:0)
+  at com.eshare.app.SharingSession$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+  at java.lang.Thread.run(Thread.java:1012)
+[2026-12-26 18:19:48.403] [host] Application-owned Sharing Area server started
+[2026-12-26 18:19:57.163] [session] Persistent socket session started
+[2026-12-26 18:20:13.501] [send] Batch started id=77e62193-0f76-4c22-bcfd-55de6370a724 files=1 bytes=138544462
+[2026-12-26 18:20:32.844] [send] Payload flushed id=77e62193-0f76-4c22-bcfd-55de6370a724 files=1; waiting for ACK
+[2026-12-26 18:20:33.105] [ack] ACK received id=77e62193-0f76-4c22-bcfd-55de6370a724 result=OK matched=true
+[2026-12-26 18:20:33.122] [send] Sender received success ACK for 1 file(s), bytes=138544462
+[2026-12-26 18:20:39.126] [receive] Batch header received id=2c111dad-ed69-4876-86bc-d9b7a87a86b7 files=1
+[2026-12-26 18:20:39.130] [receive] Incoming file started size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:20:59.832] [receive] File persisted successfully size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:20:59.852] [ack] ACK sent id=2c111dad-ed69-4876-86bc-d9b7a87a86b7 files=1 bytes=138544462 success=true
+[2026-12-26 18:20:59.855] [receive] Batch persisted count=1 bytes=138544462

@@ -1,0 +1,200 @@
+eShare diagnostic report
+App: com.eshare.app
+Device: samsung SM-A515F
+Android: 15 (SDK 35)
+Generated: 2026-12-26 18:03:10
+
+=== EVENT LOG ===
+[2026-12-26 17:59:10.334] [app] Diagnostic journal initialized
+[2026-12-26 17:59:37.339] [p2p-join] JOIN_REJECTED: Android menolak permintaan bergabung (kode 0).
+[2026-12-26 17:59:58.706] [session] Persistent socket session started
+[2026-12-26 17:59:58.709] [socket-info] local=192.168.49.89:34865 remote=192.168.49.1:8888 sendBuffer=8388608 receiveBuffer=8388608 tcpNoDelay=true keepAlive=true
+[2026-12-26 18:00:07.848] [receive] Batch header received id=2f939918-b985-4ea3-9a64-08dc1aae464a files=1
+[2026-12-26 18:00:07.863] [receive] Incoming file started size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:00:09.053] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=6766504 deltaBytes=6766504 intervalMs=1005 rateBytesPerSec=6732839
+[2026-12-26 18:00:10.056] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=13506944 deltaBytes=6740440 intervalMs=1005 rateBytesPerSec=6706905
+[2026-12-26 18:00:11.056] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=20025840 deltaBytes=6518896 intervalMs=1000 rateBytesPerSec=6518896
+[2026-12-26 18:00:12.062] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=26622928 deltaBytes=6597088 intervalMs=1005 rateBytesPerSec=6564266
+[2026-12-26 18:00:13.064] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=33315584 deltaBytes=6692656 intervalMs=1003 rateBytesPerSec=6672638
+[2026-12-26 18:00:14.070] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=39685336 deltaBytes=6369752 intervalMs=1004 rateBytesPerSec=6344374
+[2026-12-26 18:00:15.069] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=46628496 deltaBytes=6943160 intervalMs=1000 rateBytesPerSec=6943160
+[2026-12-26 18:00:16.070] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=53729488 deltaBytes=7100992 intervalMs=1001 rateBytesPerSec=7093898
+[2026-12-26 18:00:17.070] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=60616176 deltaBytes=6886688 intervalMs=1000 rateBytesPerSec=6886688
+[2026-12-26 18:00:18.074] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=67429016 deltaBytes=6812840 intervalMs=1004 rateBytesPerSec=6785697
+[2026-12-26 18:00:19.074] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=73387536 deltaBytes=5958520 intervalMs=1001 rateBytesPerSec=5952567
+[2026-12-26 18:00:20.078] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=79931048 deltaBytes=6543512 intervalMs=1004 rateBytesPerSec=6517442
+[2026-12-26 18:00:21.079] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=86276184 deltaBytes=6345136 intervalMs=1000 rateBytesPerSec=6345136
+[2026-12-26 18:00:22.080] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=91801752 deltaBytes=5525568 intervalMs=1002 rateBytesPerSec=5514538
+[2026-12-26 18:00:23.080] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=97133288 deltaBytes=5331536 intervalMs=1000 rateBytesPerSec=5331536
+[2026-12-26 18:00:24.087] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=102973072 deltaBytes=5839784 intervalMs=1006 rateBytesPerSec=5804954
+[2026-12-26 18:00:25.090] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=109583192 deltaBytes=6610120 intervalMs=1003 rateBytesPerSec=6590348
+[2026-12-26 18:00:26.091] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=116642192 deltaBytes=7059000 intervalMs=1001 rateBytesPerSec=7051948
+[2026-12-26 18:00:27.092] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=122580440 deltaBytes=5938248 intervalMs=1002 rateBytesPerSec=5926395
+[2026-12-26 18:00:28.094] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=129894288 deltaBytes=7313848 intervalMs=1002 rateBytesPerSec=7299249
+[2026-12-26 18:00:29.105] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=137032928 deltaBytes=7138640 intervalMs=1011 rateBytesPerSec=7060969
+[2026-12-26 18:00:29.312] [receive-rate] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=138544462 deltaBytes=1511534 intervalMs=206 rateBytesPerSec=7337543
+[2026-12-26 18:00:29.418] [receive-stage] batchFile=2f939918-b985-4ea3-9a64-08dc1aae464a:1 bytes=138544462 socketReadMs=20113 bufferedWriteMs=633 flushMs=2 closeMs=2 finalizeMs=71 streamAndSaveMs=21371
+[2026-12-26 18:00:29.420] [receive] File persisted successfully size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:00:29.435] [ack] ACK sent id=2f939918-b985-4ea3-9a64-08dc1aae464a files=1 bytes=138544462 success=true
+[2026-12-26 18:00:29.438] [receive] Batch persisted count=1 bytes=138544462
+[2026-12-26 18:00:39.578] [send] Batch started id=fcb49e49-87bc-472c-9cb0-d250dafd05d8 files=1 bytes=138544462
+[2026-12-26 18:00:41.021] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=14680064 deltaBytes=14680064 intervalMs=1437 rateBytesPerSec=10214763
+[2026-12-26 18:00:42.417] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=23068672 deltaBytes=8388608 intervalMs=1397 rateBytesPerSec=6004456
+[2026-12-26 18:00:43.856] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=32505856 deltaBytes=9437184 intervalMs=1438 rateBytesPerSec=6558780
+[2026-12-26 18:00:45.245] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=40894464 deltaBytes=8388608 intervalMs=1388 rateBytesPerSec=6041196
+[2026-12-26 18:00:46.656] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=49283072 deltaBytes=8388608 intervalMs=1411 rateBytesPerSec=5942009
+[2026-12-26 18:00:48.095] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=58720256 deltaBytes=9437184 intervalMs=1438 rateBytesPerSec=6561568
+[2026-12-26 18:00:49.158] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=65011712 deltaBytes=6291456 intervalMs=1063 rateBytesPerSec=5918415
+[2026-12-26 18:00:50.572] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=73400320 deltaBytes=8388608 intervalMs=1414 rateBytesPerSec=5931616
+[2026-12-26 18:00:52.014] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=82837504 deltaBytes=9437184 intervalMs=1442 rateBytesPerSec=6544172
+[2026-12-26 18:00:53.436] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=91226112 deltaBytes=8388608 intervalMs=1422 rateBytesPerSec=5899096
+[2026-12-26 18:00:54.861] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=100663296 deltaBytes=9437184 intervalMs=1425 rateBytesPerSec=6622040
+[2026-12-26 18:00:56.267] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=109051904 deltaBytes=8388608 intervalMs=1405 rateBytesPerSec=5967853
+[2026-12-26 18:00:57.667] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=117440512 deltaBytes=8388608 intervalMs=1400 rateBytesPerSec=5988848
+[2026-12-26 18:00:58.716] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=123731968 deltaBytes=6291456 intervalMs=1048 rateBytesPerSec=5998157
+[2026-12-26 18:01:00.167] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=132120576 deltaBytes=8388608 intervalMs=1450 rateBytesPerSec=5783629
+[2026-12-26 18:01:01.129] [send-rate] batchId=fcb49e49-87bc-472c-9cb0-d250dafd05d8 fileIndex=1 bytes=138544462 deltaBytes=6423886 intervalMs=961 rateBytesPerSec=6678566
+[2026-12-26 18:01:01.146] [send-stage] fileIndex=1 bytes=138544462 sourceReadMs=448 outputWriteMs=20783 streamMs=21561
+[2026-12-26 18:01:01.151] [send-stage] payloadFlushed id=fcb49e49-87bc-472c-9cb0-d250dafd05d8 files=1 bytes=138544462 payloadMs=21570
+[2026-12-26 18:01:02.227] [ack] ACK received id=fcb49e49-87bc-472c-9cb0-d250dafd05d8 result=OK matched=true
+[2026-12-26 18:01:02.230] [send-stage] ackReceived id=fcb49e49-87bc-472c-9cb0-d250dafd05d8 result=OK ackWaitMs=1074
+[2026-12-26 18:01:02.246] [send] Sender received success ACK for 1 file(s), bytes=138544462
+[2026-12-26 18:01:06.938] [socket-eof] Peer closed persistent transfer socket
+java.io.EOFException: (no message)
+  at java.io.DataInputStream.readFully(DataInputStream.java:205)
+  at java.io.DataInputStream.readUnsignedShort(DataInputStream.java:346)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:591)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:566)
+  at com.eshare.app.SharingSession.readLoop(SharingSession.kt:308)
+  at com.eshare.app.SharingSession.start$lambda$4(SharingSession.kt:136)
+  at com.eshare.app.SharingSession.$r8$lambda$Z0P_16LeDU9r01Np1vW8thG63OA(SharingSession.kt:0)
+  at com.eshare.app.SharingSession$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+  at java.lang.Thread.run(Thread.java:1012)
+[2026-12-26 18:01:06.946] [socket-close] Closing session socket
+java.io.EOFException: (no message)
+  at java.io.DataInputStream.readFully(DataInputStream.java:205)
+  at java.io.DataInputStream.readUnsignedShort(DataInputStream.java:346)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:591)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:566)
+  at com.eshare.app.SharingSession.readLoop(SharingSession.kt:308)
+  at com.eshare.app.SharingSession.start$lambda$4(SharingSession.kt:136)
+  at com.eshare.app.SharingSession.$r8$lambda$Z0P_16LeDU9r01Np1vW8thG63OA(SharingSession.kt:0)
+  at com.eshare.app.SharingSession$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+  at java.lang.Thread.run(Thread.java:1012)
+[2026-12-26 18:01:06.974] [disconnect] Sharing session disconnected
+java.io.EOFException: (no message)
+  at java.io.DataInputStream.readFully(DataInputStream.java:205)
+  at java.io.DataInputStream.readUnsignedShort(DataInputStream.java:346)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:591)
+  at java.io.DataInputStream.readUTF(DataInputStream.java:566)
+  at com.eshare.app.SharingSession.readLoop(SharingSession.kt:308)
+  at com.eshare.app.SharingSession.start$lambda$4(SharingSession.kt:136)
+  at com.eshare.app.SharingSession.$r8$lambda$Z0P_16LeDU9r01Np1vW8thG63OA(SharingSession.kt:0)
+  at com.eshare.app.SharingSession$$ExternalSyntheticLambda0.run(R8$$SyntheticClass:0)
+  at java.lang.Thread.run(Thread.java:1012)
+[2026-12-26 18:01:21.532] [host-p2p] P2P Sharing Area server started on p2p-wlan0-0//192.168.49.1
+[2026-12-26 18:01:36.720] [session] Persistent socket session started
+[2026-12-26 18:01:36.723] [socket-info] local=192.168.49.1:8888 remote=192.168.49.188:43645 sendBuffer=8388608 receiveBuffer=8388608 tcpNoDelay=true keepAlive=true
+[2026-12-26 18:01:46.813] [send] Batch started id=aada4770-0202-4caf-8d83-af08d7b2985c files=1 bytes=138544462
+[2026-12-26 18:01:48.422] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=8388608 deltaBytes=8388608 intervalMs=1605 rateBytesPerSec=5224197
+[2026-12-26 18:01:50.062] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=16777216 deltaBytes=8388608 intervalMs=1639 rateBytesPerSec=5115244
+[2026-12-26 18:01:51.673] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=22020096 deltaBytes=5242880 intervalMs=1610 rateBytesPerSec=3255192
+[2026-12-26 18:01:53.211] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=28311552 deltaBytes=6291456 intervalMs=1538 rateBytesPerSec=4089706
+[2026-12-26 18:01:54.771] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=34603008 deltaBytes=6291456 intervalMs=1560 rateBytesPerSec=4032633
+[2026-12-26 18:01:56.390] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=40894464 deltaBytes=6291456 intervalMs=1618 rateBytesPerSec=3886223
+[2026-12-26 18:01:57.956] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=46137344 deltaBytes=5242880 intervalMs=1565 rateBytesPerSec=3348490
+[2026-12-26 18:01:59.487] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=52428800 deltaBytes=6291456 intervalMs=1531 rateBytesPerSec=4108061
+[2026-12-26 18:02:01.028] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=57671680 deltaBytes=5242880 intervalMs=1540 rateBytesPerSec=3402535
+[2026-12-26 18:02:02.555] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=63963136 deltaBytes=6291456 intervalMs=1526 rateBytesPerSec=4121823
+[2026-12-26 18:02:04.086] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=70254592 deltaBytes=6291456 intervalMs=1530 rateBytesPerSec=4110561
+[2026-12-26 18:02:05.602] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=75497472 deltaBytes=5242880 intervalMs=1516 rateBytesPerSec=3456188
+[2026-12-26 18:02:07.190] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=81788928 deltaBytes=6291456 intervalMs=1587 rateBytesPerSec=3963627
+[2026-12-26 18:02:08.799] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=88080384 deltaBytes=6291456 intervalMs=1609 rateBytesPerSec=3908500
+[2026-12-26 18:02:10.337] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=94371840 deltaBytes=6291456 intervalMs=1537 rateBytesPerSec=4092270
+[2026-12-26 18:02:11.875] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=99614720 deltaBytes=5242880 intervalMs=1538 rateBytesPerSec=3407381
+[2026-12-26 18:02:13.391] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=105906176 deltaBytes=6291456 intervalMs=1515 rateBytesPerSec=4151702
+[2026-12-26 18:02:14.917] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=111149056 deltaBytes=5242880 intervalMs=1526 rateBytesPerSec=3435401
+[2026-12-26 18:02:16.456] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=117440512 deltaBytes=6291456 intervalMs=1538 rateBytesPerSec=4088605
+[2026-12-26 18:02:18.016] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=123731968 deltaBytes=6291456 intervalMs=1559 rateBytesPerSec=4033123
+[2026-12-26 18:02:19.567] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=130023424 deltaBytes=6291456 intervalMs=1551 rateBytesPerSec=4055560
+[2026-12-26 18:02:21.110] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=135266304 deltaBytes=5242880 intervalMs=1543 rateBytesPerSec=3396541
+[2026-12-26 18:02:21.824] [send-rate] batchId=aada4770-0202-4caf-8d83-af08d7b2985c fileIndex=1 bytes=138544462 deltaBytes=3278158 intervalMs=713 rateBytesPerSec=4595400
+[2026-12-26 18:02:21.829] [send-stage] fileIndex=1 bytes=138544462 sourceReadMs=224 outputWriteMs=34310 streamMs=35012
+[2026-12-26 18:02:21.835] [send-stage] payloadFlushed id=aada4770-0202-4caf-8d83-af08d7b2985c files=1 bytes=138544462 payloadMs=35018
+[2026-12-26 18:02:23.443] [ack] ACK received id=aada4770-0202-4caf-8d83-af08d7b2985c result=OK matched=true
+[2026-12-26 18:02:23.447] [send-stage] ackReceived id=aada4770-0202-4caf-8d83-af08d7b2985c result=OK ackWaitMs=1608
+[2026-12-26 18:02:23.463] [send] Sender received success ACK for 1 file(s), bytes=138544462
+[2026-12-26 18:02:29.061] [receive] Batch header received id=c5531b9c-1624-4c7e-94ae-1638c185c250 files=1
+[2026-12-26 18:02:29.066] [receive] Incoming file started size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:02:30.214] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=3596832 deltaBytes=3596832 intervalMs=1004 rateBytesPerSec=3582501
+[2026-12-26 18:02:31.215] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=6901168 deltaBytes=3304336 intervalMs=1002 rateBytesPerSec=3297740
+[2026-12-26 18:02:32.229] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=10590672 deltaBytes=3689504 intervalMs=1013 rateBytesPerSec=3642155
+[2026-12-26 18:02:33.252] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=14296104 deltaBytes=3705432 intervalMs=1023 rateBytesPerSec=3622123
+[2026-12-26 18:02:34.276] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=18137648 deltaBytes=3841544 intervalMs=1025 rateBytesPerSec=3747847
+[2026-12-26 18:02:35.301] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=21954576 deltaBytes=3816928 intervalMs=1024 rateBytesPerSec=3727468
+[2026-12-26 18:02:36.329] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=25980016 deltaBytes=4025440 intervalMs=1029 rateBytesPerSec=3911992
+[2026-12-26 18:02:37.353] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=29870792 deltaBytes=3890776 intervalMs=1023 rateBytesPerSec=3803300
+[2026-12-26 18:02:38.372] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=33725368 deltaBytes=3854576 intervalMs=1019 rateBytesPerSec=3782704
+[2026-12-26 18:02:39.396] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=37655240 deltaBytes=3929872 intervalMs=1024 rateBytesPerSec=3837765
+[2026-12-26 18:02:40.421] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=41738600 deltaBytes=4083360 intervalMs=1026 rateBytesPerSec=3979883
+[2026-12-26 18:02:41.444] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=45774176 deltaBytes=4035576 intervalMs=1023 rateBytesPerSec=3944844
+[2026-12-26 18:02:42.469] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=49790928 deltaBytes=4016752 intervalMs=1024 rateBytesPerSec=3922609
+[2026-12-26 18:02:43.497] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=53796096 deltaBytes=4005168 intervalMs=1028 rateBytesPerSec=3896077
+[2026-12-26 18:02:44.517] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=57833120 deltaBytes=4037024 intervalMs=1020 rateBytesPerSec=3957866
+[2026-12-26 18:02:45.540] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=61907792 deltaBytes=4074672 intervalMs=1024 rateBytesPerSec=3979171
+[2026-12-26 18:02:46.565] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=65907168 deltaBytes=3999376 intervalMs=1024 rateBytesPerSec=3905640
+[2026-12-26 18:02:47.596] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=69926816 deltaBytes=4019648 intervalMs=1031 rateBytesPerSec=3898785
+[2026-12-26 18:02:48.614] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=74008728 deltaBytes=4081912 intervalMs=1018 rateBytesPerSec=4009736
+[2026-12-26 18:02:49.635] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=78139872 deltaBytes=4131144 intervalMs=1022 rateBytesPerSec=4042215
+[2026-12-26 18:02:50.665] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=82279704 deltaBytes=4139832 intervalMs=1029 rateBytesPerSec=4023160
+[2026-12-26 18:02:51.686] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=86286320 deltaBytes=4006616 intervalMs=1021 rateBytesPerSec=3924207
+[2026-12-26 18:02:52.708] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=90384160 deltaBytes=4097840 intervalMs=1023 rateBytesPerSec=4005708
+[2026-12-26 18:02:53.732] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=94639832 deltaBytes=4255672 intervalMs=1024 rateBytesPerSec=4155929
+[2026-12-26 18:02:54.757] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=98911432 deltaBytes=4271600 intervalMs=1024 rateBytesPerSec=4171484
+[2026-12-26 18:02:55.782] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=102996240 deltaBytes=4084808 intervalMs=1026 rateBytesPerSec=3981294
+[2026-12-26 18:02:56.803] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=107208472 deltaBytes=4212232 intervalMs=1020 rateBytesPerSec=4129639
+[2026-12-26 18:02:57.829] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=111329480 deltaBytes=4121008 intervalMs=1026 rateBytesPerSec=4016576
+[2026-12-26 18:02:58.851] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=115488136 deltaBytes=4158656 intervalMs=1023 rateBytesPerSec=4065157
+[2026-12-26 18:02:59.876] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=119516472 deltaBytes=4028336 intervalMs=1024 rateBytesPerSec=3933921
+[2026-12-26 18:03:00.899] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=123586800 deltaBytes=4070328 intervalMs=1024 rateBytesPerSec=3974929
+[2026-12-26 18:03:01.927] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=127631064 deltaBytes=4044264 intervalMs=1027 rateBytesPerSec=3937939
+[2026-12-26 18:03:02.947] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=131865016 deltaBytes=4233952 intervalMs=1020 rateBytesPerSec=4150933
+[2026-12-26 18:03:03.972] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=135915072 deltaBytes=4050056 intervalMs=1025 rateBytesPerSec=3951274
+[2026-12-26 18:03:04.607] [receive-rate] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=138544462 deltaBytes=2629390 intervalMs=635 rateBytesPerSec=4140771
+[2026-12-26 18:03:04.685] [receive-stage] batchFile=c5531b9c-1624-4c7e-94ae-1638c185c250:1 bytes=138544462 socketReadMs=34016 bufferedWriteMs=625 flushMs=2 closeMs=2 finalizeMs=63 streamAndSaveMs=35476
+[2026-12-26 18:03:04.687] [receive] File persisted successfully size=138544462 mime=application/vnd.android.package-archive
+[2026-12-26 18:03:04.706] [ack] ACK sent id=c5531b9c-1624-4c7e-94ae-1638c185c250 files=1 bytes=138544462 success=true
+[2026-12-26 18:03:04.708] [receive] Batch persisted count=1 bytes=138544462
+[2026-12-26 18:03:07.650] [socket-close] Closing session socket
+java.io.IOException: Anda keluar dari Sharing Area.
+  at com.eshare.app.SharingSession.disconnect(SharingSession.kt:480)
+  at com.eshare.app.EShareHostRuntime.stop(EShareHostRuntime.kt:433)
+  at com.eshare.app.MainActivity.stopReceive(MainActivity.kt:10012)
+  at com.eshare.app.MainActivity.showSharingAreaPage$lambda$0$16$1$0(MainActivity.kt:3365)
+  at com.eshare.app.MainActivity.$r8$lambda$Uji2r9kUu23GY8n5hE1a7QxVkxc(MainActivity.kt:0)
+  at com.eshare.app.MainActivity$$ExternalSyntheticLambda171.onClick(R8$$SyntheticClass:0)
+  at com.android.internal.app.AlertController$ButtonHandler.handleMessage(AlertController.java:189)
+  at android.os.Handler.dispatchMessage(Unknown Source:21)
+  at android.os.Looper.loopOnce(Unknown Source:185)
+  at android.os.Looper.loop(Unknown Source:34)
+  at android.app.ActivityThread.main(Unknown Source:107)
+  at java.lang.reflect.Method.invoke(Native Method)
+  at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+[2026-12-26 18:03:07.668] [disconnect] Sharing session disconnected
+java.io.IOException: Anda keluar dari Sharing Area.
+  at com.eshare.app.SharingSession.disconnect(SharingSession.kt:480)
+  at com.eshare.app.EShareHostRuntime.stop(EShareHostRuntime.kt:433)
+  at com.eshare.app.MainActivity.stopReceive(MainActivity.kt:10012)
+  at com.eshare.app.MainActivity.showSharingAreaPage$lambda$0$16$1$0(MainActivity.kt:3365)
+  at com.eshare.app.MainActivity.$r8$lambda$Uji2r9kUu23GY8n5hE1a7QxVkxc(MainActivity.kt:0)
+  at com.eshare.app.MainActivity$$ExternalSyntheticLambda171.onClick(R8$$SyntheticClass:0)
+  at com.android.internal.app.AlertController$ButtonHandler.handleMessage(AlertController.java:189)
+  at android.os.Handler.dispatchMessage(Unknown Source:21)
+  at android.os.Looper.loopOnce(Unknown Source:185)
+  at android.os.Looper.loop(Unknown Source:34)
+  at android.app.ActivityThread.main(Unknown Source:107)
+  at java.lang.reflect.Method.invoke(Native Method)
+  at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:619)
+  at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:929)
+[2026-12-26 18:03:07.687] [host] Application-owned Sharing Area stopped
